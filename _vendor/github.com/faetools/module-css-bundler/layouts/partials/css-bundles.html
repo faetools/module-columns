@@ -174,18 +174,15 @@
 			{{ $options = dict "config" "katex-postcss.config.js" }}
 		{{ end }}
 		{{ $bundle = $bundle | resources.PostCSS $options }}
-
-	{{ end }}
-
-	{{ if $bundle.Err }}
 		<!--
+			Make any errors appear right away.
 			If you get an error here it means PostCSS has failed.
 		-->
-		{{ errorf "%#v" $bundle.Err }}
-
+		{{ $bundle.Content }}
+	{{ end }}
 
 	<!-- Check if CSS was fully purged, only minify and set in scratch if not. -->
-	{{ else if and $bundle (gt (len $bundle.Content) 0) }}
+	{{ if and $bundle (gt (len $bundle.Content) 0) }}
 		{{ $bundle = $bundle | minify | resources.Fingerprint "md5" }}
 
 		<!-- Get all URLs contained in the bundle. -->

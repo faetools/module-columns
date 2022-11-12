@@ -1,4 +1,4 @@
-module github.com/faetools/notion-to-goldmark
+module github.com/faetools/module-columns
 
 go 1.19
 
