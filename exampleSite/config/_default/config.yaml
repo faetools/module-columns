@@ -1,0 +1,6 @@
+title: Example Columns Site
+module:
+  imports:
+    - path: github.com/faetools/module-columns
+build:
+  writeStats: true

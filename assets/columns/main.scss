@@ -1,0 +1,14 @@
+// credit: https://smolcss.dev/#smol-flexbox-grid
+
+.columns {
+	--min: 20ch;
+	--gap: 1rem;
+
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--gap);
+}
+
+.columns>* {
+	flex: 1 1 var(--min);
+}
