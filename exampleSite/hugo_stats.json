@@ -8,15 +8,17 @@
       "head",
       "header",
       "html",
+      "li",
       "link",
       "meta",
       "p",
       "script",
-      "title"
+      "title",
+      "ul"
     ],
     "classes": [
-      "column",
       "columns",
+      "foo",
       "title"
     ],
     "ids": null

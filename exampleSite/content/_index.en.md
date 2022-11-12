@@ -6,24 +6,48 @@ We are demonstrating columns.
 
 {{< columns >}}
 
-{{% column %}}
+{{< column >}}
 
-This is the first column.
+{{< myshortcode >}}
 
-And it has some text.
+{{< /column >}}
 
-{{% /column %}}
+{{< column >}}
 
-{{% column %}}
+Some text.
 
-Column #2!
+{{< myshortcode >}}
 
-{{% /column %}}
+{{< /column >}}
 
-{{% column %}}
+{{< /columns >}}
 
-This is the last column.
+We are demonstrating simple text:
 
-{{% /column %}}
+{{< columns >}}
+
+{{< column >}}
+
+First column is here.
+
+The second paragraph of the first column.
+
+{{< /column >}}
+
+{{< column >}}
+
+This is the second column.
+
+{{< /column >}}
+
+{{< column >}}
+
+The third column has a list:
+
+- a
+- b
+- c
+
+{{< /column >}}
 
 {{< /columns >}}
