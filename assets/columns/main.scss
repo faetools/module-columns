@@ -7,8 +7,14 @@
 	display: flex;
 	flex-wrap: wrap;
 	gap: var(--gap);
-}
 
-.columns>* {
-	flex: 1 1 var(--min);
+	&>* {
+		flex: 1 1 var(--min);
+	}
+
+	img {
+		// width should not be larger than the parent
+		max-width: 100%;
+		height: auto;
+	}
 }
