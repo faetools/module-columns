@@ -6,4 +6,6 @@ replace github.com/faetools/module-columns => ../
 
 require (
 	github.com/faetools/module-columns v0.0.0-00010101000000-000000000000 // indirect
+	github.com/faetools/module-css-bundler v0.0.0-20261226171737-1449bdb7b6ad // indirect
+	github.com/faetools/module-helpers v0.0.0-20261225025129-8431458bf288 // indirect
 )
