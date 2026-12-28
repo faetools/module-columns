@@ -3,6 +3,45 @@
 
 [![Template Reference](https://img.shields.io/badge/reference-templates-blue)](docs/reference.md) ![Template Coverage](https://img.shields.io/badge/template_coverage-100%25-brightgreen)
 
+<h3 align="center">Columns side by side on a Hugo page</h3>
+
+A Hugo module with the shortcodes `columns` and `column`, which set Markdown side by side. The columns are equally wide, and wrap below each other where a screen is too narrow for them.
+
+## Usage
+
+Import the module in the site's configuration, and have the pages render the `head/css` partial of [module-css-bundler](https://github.com/faetools/module-css-bundler) in their head, as the [example site](exampleSite/layouts/_default/baseof.html) does:
+
+```yaml
+module:
+  imports:
+    - path: github.com/faetools/module-columns
+```
+
+Then put any number of columns into `columns`:
+
+```go-html-template
+{{< columns >}}
+
+{{< column >}}
+
+This is the **first** column.
+
+{{< /column >}}
+
+{{< column >}}
+
+The second one has a list:
+
+- a
+- b
+
+{{< /column >}}
+
+{{< /columns >}}
+```
+
+A column may hold other shortcodes too.
+
 ## Additional Information
 
 - [**Template Reference**](docs/reference.md): the partials, shortcodes and render hooks, as their contracts document them.
